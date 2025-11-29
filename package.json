@@ -1,0 +1,45 @@
+{
+  "name": "multilingual-language-learning",
+  "version": "1.0.0",
+  "description": "Interactive language learning app with Inworld AI TTS/STT and Supabase integration",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch backend/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "db:generate": "supabase gen types typescript --project-id \"$SUPABASE_PROJECT_ID\" > backend/types/supabase.ts"
+  },
+  "keywords": [
+    "language-learning",
+    "inworld-ai",
+    "supabase",
+    "tts",
+    "stt",
+    "mandarin",
+    "french"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@inworld/nodejs-sdk": "^1.9.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "express": "^4.18.2",
+    "ws": "^8.16.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "onnxruntime-node": "^1.16.3",
+    "@ricky0123/vad-node": "^0.0.13"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.6",
+    "@types/ws": "^8.5.10",
+    "@types/cors": "^2.8.17",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
